@@ -1,0 +1,425 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\c#\\QLKTX\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\leavedstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\leavedstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\newstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\newstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\updatedeletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\updatedeletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\studentfees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\studentfees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\dashboard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\leavedemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\leavedemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\leavedemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\leavedemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\updatedeletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\updatedeletestudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\addnewroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\addnewroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\addnewroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\addnewroom.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\updatedeleteemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\updatedeleteemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\allemployeeworking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\allemployeeworking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\allemployeeworking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\allemployeeworking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\employeepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\employeepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\employeepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\employeepayment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\updatedeleteemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\updatedeleteemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\leavedstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\leavedstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\studentfees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\studentfees.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\allstudentliving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\allstudentliving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|E:\\c#\\QLKTX\\qlktx\\allstudentliving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\allstudentliving.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\myfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\myfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|e:\\c#\\qlktx\\qlktx\\addnewroom.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E25AC96E-29DD-4935-943C-CAC6EED2977C}|QLKTX\\QLKTX.csproj|solutionrelative:qlktx\\addnewroom.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewStudent.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\NewStudent.cs",
+              "RelativeDocumentMoniker": "QLKTX\\NewStudent.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\NewStudent.cs [Design]",
+              "RelativeToolTip": "QLKTX\\NewStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T16:13:16.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LeavedStudent.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\LeavedStudent.cs",
+              "RelativeDocumentMoniker": "QLKTX\\LeavedStudent.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\LeavedStudent.cs [Design]",
+              "RelativeToolTip": "QLKTX\\LeavedStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T12:10:46.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\Form1.cs",
+              "RelativeDocumentMoniker": "QLKTX\\Form1.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\Form1.cs [Design]",
+              "RelativeToolTip": "QLKTX\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T05:21:27.47Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\Form1.cs",
+              "RelativeDocumentMoniker": "QLKTX\\Form1.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\Form1.cs",
+              "RelativeToolTip": "QLKTX\\Form1.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA8wAkAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T05:58:02.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UpdateDeleteStudent.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\UpdateDeleteStudent.cs",
+              "RelativeDocumentMoniker": "QLKTX\\UpdateDeleteStudent.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\UpdateDeleteStudent.cs [Design]",
+              "RelativeToolTip": "QLKTX\\UpdateDeleteStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-26T05:59:19.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DashBoard.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\DashBoard.cs",
+              "RelativeDocumentMoniker": "QLKTX\\DashBoard.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\DashBoard.cs",
+              "RelativeToolTip": "QLKTX\\DashBoard.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:46:12.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LeavedEmployee.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\LeavedEmployee.cs",
+              "RelativeDocumentMoniker": "QLKTX\\LeavedEmployee.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\LeavedEmployee.cs",
+              "RelativeToolTip": "QLKTX\\LeavedEmployee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:44:20.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StudentFees.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\StudentFees.cs",
+              "RelativeDocumentMoniker": "QLKTX\\StudentFees.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\StudentFees.cs [Design]",
+              "RelativeToolTip": "QLKTX\\StudentFees.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T07:34:44.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LeavedEmployee.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\LeavedEmployee.cs",
+              "RelativeDocumentMoniker": "QLKTX\\LeavedEmployee.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\LeavedEmployee.cs [Design]",
+              "RelativeToolTip": "QLKTX\\LeavedEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:42:37.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DashBoard.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\DashBoard.cs",
+              "RelativeDocumentMoniker": "QLKTX\\DashBoard.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\DashBoard.cs [Design]",
+              "RelativeToolTip": "QLKTX\\DashBoard.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:46:09.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateDeleteStudent.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\UpdateDeleteStudent.cs",
+              "RelativeDocumentMoniker": "QLKTX\\UpdateDeleteStudent.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\UpdateDeleteStudent.cs",
+              "RelativeToolTip": "QLKTX\\UpdateDeleteStudent.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAswIMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T18:04:47.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AddNewRoom.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\AddNewRoom.cs",
+              "RelativeDocumentMoniker": "QLKTX\\AddNewRoom.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\AddNewRoom.cs",
+              "RelativeToolTip": "QLKTX\\AddNewRoom.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAAAHMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T18:50:01.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddNewRoom.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\AddNewRoom.cs",
+              "RelativeDocumentMoniker": "QLKTX\\AddNewRoom.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\AddNewRoom.cs [Design]",
+              "RelativeToolTip": "QLKTX\\AddNewRoom.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T13:37:40.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UpdateDeleteEmployee.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\UpdateDeleteEmployee.cs",
+              "RelativeDocumentMoniker": "QLKTX\\UpdateDeleteEmployee.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\UpdateDeleteEmployee.cs",
+              "RelativeToolTip": "QLKTX\\UpdateDeleteEmployee.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAUwHAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T13:57:21.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeePayment.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\EmployeePayment.cs",
+              "RelativeDocumentMoniker": "QLKTX\\EmployeePayment.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\EmployeePayment.cs",
+              "RelativeToolTip": "QLKTX\\EmployeePayment.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAewBwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:16:02.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AllEmployeeWorking.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\AllEmployeeWorking.cs",
+              "RelativeDocumentMoniker": "QLKTX\\AllEmployeeWorking.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\AllEmployeeWorking.cs",
+              "RelativeToolTip": "QLKTX\\AllEmployeeWorking.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACAAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:30:47.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LeavedStudent.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\LeavedStudent.cs",
+              "RelativeDocumentMoniker": "QLKTX\\LeavedStudent.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\LeavedStudent.cs",
+              "RelativeToolTip": "QLKTX\\LeavedStudent.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAYwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T12:14:14.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "StudentFees.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\StudentFees.cs",
+              "RelativeDocumentMoniker": "QLKTX\\StudentFees.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\StudentFees.cs",
+              "RelativeToolTip": "QLKTX\\StudentFees.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADgvx0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T07:59:12.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AllStudentLiving.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\AllStudentLiving.cs",
+              "RelativeDocumentMoniker": "QLKTX\\AllStudentLiving.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\AllStudentLiving.cs",
+              "RelativeToolTip": "QLKTX\\AllStudentLiving.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T11:51:16.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "MyFunction.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\MyFunction.cs",
+              "RelativeDocumentMoniker": "QLKTX\\MyFunction.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\MyFunction.cs",
+              "RelativeToolTip": "QLKTX\\MyFunction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T12:43:34.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddNewRoom.Designer.cs",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\AddNewRoom.Designer.cs",
+              "RelativeDocumentMoniker": "QLKTX\\AddNewRoom.Designer.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\AddNewRoom.Designer.cs",
+              "RelativeToolTip": "QLKTX\\AddNewRoom.Designer.cs",
+              "ViewState": "AgIAAC4BAAAAAAAAAAAwwI0BAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-28T19:00:06.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AllEmployeeWorking.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\AllEmployeeWorking.cs",
+              "RelativeDocumentMoniker": "QLKTX\\AllEmployeeWorking.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\AllEmployeeWorking.cs [Design]",
+              "RelativeToolTip": "QLKTX\\AllEmployeeWorking.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T16:26:01.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeePayment.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\EmployeePayment.cs",
+              "RelativeDocumentMoniker": "QLKTX\\EmployeePayment.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\EmployeePayment.cs [Design]",
+              "RelativeToolTip": "QLKTX\\EmployeePayment.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T15:16:36.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UpdateDeleteEmployee.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\UpdateDeleteEmployee.cs",
+              "RelativeDocumentMoniker": "QLKTX\\UpdateDeleteEmployee.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\UpdateDeleteEmployee.cs [Design]",
+              "RelativeToolTip": "QLKTX\\UpdateDeleteEmployee.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T14:03:56.06Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AllStudentLiving.cs [Design]",
+              "DocumentMoniker": "E:\\c#\\QLKTX\\QLKTX\\AllStudentLiving.cs",
+              "RelativeDocumentMoniker": "QLKTX\\AllStudentLiving.cs",
+              "ToolTip": "E:\\c#\\QLKTX\\QLKTX\\AllStudentLiving.cs [Design]",
+              "RelativeToolTip": "QLKTX\\AllStudentLiving.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-29T11:47:26.953Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
